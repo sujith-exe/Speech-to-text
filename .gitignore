@@ -1,0 +1,25 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Build files
+build/
+dist/
+*.spec
+
+# Whisper cache (optional)
+models/
+
+# Test files
+audio.mp3
+video.mp4
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# VS Code
+.vscode/
